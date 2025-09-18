@@ -1,0 +1,7 @@
+{
+  "name": "Tuesday - AI Chatbot",
+  "description": "Tuesday is a smart AI assistant powered by the Google Gemini API, featuring a vibrant and minimal UI, live streaming responses, multi-conversation support, voice commands, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
